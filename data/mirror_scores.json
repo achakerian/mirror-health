@@ -1,112 +1,112 @@
 {
-  "generated_at": "2026-12-10T06:03:48.865459Z",
+  "generated_at": "2026-12-11T01:01:11.523846Z",
   "runner_geo": {
-    "ip": "172.208.158.211",
-    "city": "Cheyenne",
-    "region": "Wyoming",
+    "ip": "128.85.147.152",
+    "city": "Boydton",
+    "region": "Virginia",
     "country": "US",
     "org": "AS8075 Microsoft Corporation",
-    "timezone": "America/Denver"
+    "timezone": "America/New_York"
   },
   "scrapers": {
     "tpb": [
       {
         "url": "https://piratebayproxy.live",
         "tier": "GOAT",
-        "score": 0.8639888213276826,
-        "avg_response_ms": 323.45343399999894,
+        "score": 0.8598409186391535,
+        "avg_response_ms": 320.36797999999817,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:45.364204Z",
+        "last_checked": "2026-12-11T01:01:03.703475Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://pirateproxy.live",
         "tier": "GOAT",
-        "score": 0.8639882481230188,
-        "avg_response_ms": 447.04838460000144,
+        "score": 0.8598403363416066,
+        "avg_response_ms": 476.4689819000005,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:41.961949Z",
+        "last_checked": "2026-12-11T01:00:59.787148Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://thepiratebay10.info",
         "tier": "GOAT",
-        "score": 0.8639879282492995,
-        "avg_response_ms": 594.8877675999995,
+        "score": 0.8598399938195777,
+        "avg_response_ms": 324.4146713999996,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:40.458359Z",
+        "last_checked": "2026-12-11T01:00:55.549648Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://thepiratebay10.xyz",
         "tier": "GOAT",
-        "score": 0.8639874986865675,
-        "avg_response_ms": 174.58976689999662,
+        "score": 0.8598395535730714,
+        "avg_response_ms": 177.71224819999674,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:36.815589Z",
+        "last_checked": "2026-12-11T01:00:52.409823Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://tpb.party",
         "tier": "GOAT",
-        "score": 0.8639864544472505,
-        "avg_response_ms": 363.99172750000093,
+        "score": 0.8598384857190612,
+        "avg_response_ms": 341.0173308000005,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:28.359960Z",
+        "last_checked": "2026-12-11T01:00:44.571697Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://piratebay.party",
         "tier": "GOAT",
-        "score": 0.8639861199364196,
-        "avg_response_ms": 459.0707830999974,
+        "score": 0.8598381359507088,
+        "avg_response_ms": 452.99644359999854,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:26.084650Z",
+        "last_checked": "2026-12-11T01:00:41.550452Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://piratebay.live",
         "tier": "GOAT",
-        "score": 0.8639856670401049,
-        "avg_response_ms": 322.69822580000607,
+        "score": 0.8598376610767452,
+        "avg_response_ms": 324.726676400007,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:22.330717Z",
+        "last_checked": "2026-12-11T01:00:36.412062Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://thepiratebay.party",
         "tier": "GOAT",
-        "score": 0.8639847037046299,
-        "avg_response_ms": 386.9351175999992,
+        "score": 0.8598366834239931,
+        "avg_response_ms": 419.1113841999997,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:18.013670Z",
+        "last_checked": "2026-12-11T01:00:31.016012Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://thepiratebay10.org",
         "tier": "GOAT",
-        "score": 0.8639711978152435,
-        "avg_response_ms": 362.7384014000007,
+        "score": 0.8598239865524283,
+        "avg_response_ms": 357.6158024999998,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:33.360739Z",
+        "last_checked": "2026-12-11T01:00:49.062488Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://thepiratebay.zone",
         "tier": "GOAT",
-        "score": 0.863969897638841,
-        "avg_response_ms": 262.048927499994,
+        "score": 0.8598226046559089,
+        "avg_response_ms": 268.42564379999413,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:20.994040Z",
+        "last_checked": "2026-12-11T01:00:34.028422Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://piratebayproxy.info",
         "tier": "GOAT",
-        "score": 0.8545772892087626,
-        "avg_response_ms": 136.38929469999965,
+        "score": 0.8508604597182341,
+        "avg_response_ms": 142.437165799997,
         "fallen_comrade": false,
-        "last_checked": "2026-12-10T06:03:46.981509Z",
+        "last_checked": "2026-12-11T01:01:07.605469Z",
         "cloudflare_detected": false
       }
     ],
@@ -114,19 +114,19 @@
       {
         "url": "https://eztv.wf",
         "tier": "GOAT",
-        "score": 0.8274928892345079,
-        "avg_response_ms": 696.1975905000011,
+        "score": 0.8249233469097064,
+        "avg_response_ms": 741.2194514000007,
         "fallen_comrade": true,
-        "last_checked": "2026-12-10T06:03:18.033256Z",
+        "last_checked": "2026-12-11T01:00:31.034547Z",
         "cloudflare_detected": false
       },
       {
         "url": "https://eztv.tf",
         "tier": "GOAT",
-        "score": 0.8215964688952349,
-        "avg_response_ms": 1045.4224745000022,
+        "score": 0.8192643983051182,
+        "avg_response_ms": 1045.6209078000024,
         "fallen_comrade": true,
-        "last_checked": "2026-12-10T06:03:24.802296Z",
+        "last_checked": "2026-12-11T01:00:35.045124Z",
         "cloudflare_detected": false
       }
     ]
