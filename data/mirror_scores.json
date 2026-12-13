@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-13T15:26:47.388599Z",
+  "generated_at": "2026-12-13T17:03:54.530922Z",
   "runner_geo": {
-    "ip": "130.131.205.81",
-    "city": "Des Moines",
-    "region": "Iowa",
+    "ip": "145.132.102.182",
+    "city": "Boydton",
+    "region": "Virginia",
     "country": "US",
     "org": "AS8075 Microsoft Corporation",
-    "timezone": "America/Chicago"
+    "timezone": "America/New_York"
   },
   "scrapers": {
     "tpb": [
       {
         "url": "https://piratebayproxy.live",
         "tier": "GOAT",
-        "score": 0.8505939021696818,
+        "score": 0.8497432023926921,
         "avg_response_ms": 336.6042148000005,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:40.285047Z",
@@ -22,7 +22,7 @@
       {
         "url": "https://pirateproxy.live",
         "tier": "GOAT",
-        "score": 0.8505933340874765,
+        "score": 0.8497426321945117,
         "avg_response_ms": 522.3495769999993,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:37.825417Z",
@@ -31,7 +31,7 @@
       {
         "url": "https://thepiratebay10.info",
         "tier": "GOAT",
-        "score": 0.8505929495751653,
+        "score": 0.8497422453323644,
         "avg_response_ms": 316.33887899999564,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:33.615782Z",
@@ -40,7 +40,7 @@
       {
         "url": "https://thepiratebay10.xyz",
         "tier": "GOAT",
-        "score": 0.850592474978295,
+        "score": 0.8497417685105647,
         "avg_response_ms": 157.97363620000056,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:29.174930Z",
@@ -49,7 +49,7 @@
       {
         "url": "https://tpb.party",
         "tier": "GOAT",
-        "score": 0.85059139003358,
+        "score": 0.849740679026818,
         "avg_response_ms": 382.60046860000114,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:20.708227Z",
@@ -58,7 +58,7 @@
       {
         "url": "https://piratebay.party",
         "tier": "GOAT",
-        "score": 0.8505909992316337,
+        "score": 0.8497402858455623,
         "avg_response_ms": 471.2872903999958,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:18.101684Z",
@@ -67,7 +67,7 @@
       {
         "url": "https://piratebay.live",
         "tier": "GOAT",
-        "score": 0.8505905189382876,
+        "score": 0.8497398033005938,
         "avg_response_ms": 340.3879701999998,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:15.322260Z",
@@ -76,7 +76,7 @@
       {
         "url": "https://thepiratebay.party",
         "tier": "GOAT",
-        "score": 0.8505894725966733,
+        "score": 0.8497387520537254,
         "avg_response_ms": 419.17336520000146,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:07.718046Z",
@@ -85,7 +85,7 @@
       {
         "url": "https://thepiratebay10.org",
         "tier": "GOAT",
-        "score": 0.8505795583994233,
+        "score": 0.849728862167154,
         "avg_response_ms": 363.851112899998,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:25.227674Z",
@@ -94,7 +94,7 @@
       {
         "url": "https://thepiratebay.zone",
         "tier": "GOAT",
-        "score": 0.8505780045706681,
+        "score": 0.8497272984459685,
         "avg_response_ms": 256.9487023999969,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:12.136361Z",
@@ -103,7 +103,7 @@
       {
         "url": "https://piratebayproxy.info",
         "tier": "GOAT",
-        "score": 0.8431668406754488,
+        "score": 0.8423230029793779,
         "avg_response_ms": 201.53473869999556,
         "fallen_comrade": false,
         "last_checked": "2026-12-13T15:26:44.771322Z",
@@ -114,7 +114,7 @@
       {
         "url": "https://eztv.wf",
         "tier": "GOAT",
-        "score": 0.821476347517232,
+        "score": 0.8206476000797862,
         "avg_response_ms": 564.6437130000024,
         "fallen_comrade": true,
         "last_checked": "2026-12-13T15:26:07.735444Z",
@@ -123,7 +123,7 @@
       {
         "url": "https://eztv.tf",
         "tier": "GOAT",
-        "score": 0.8167099840123573,
+        "score": 0.8158838607205466,
         "avg_response_ms": 583.0060328999991,
         "fallen_comrade": true,
         "last_checked": "2026-12-13T15:26:12.687396Z",
