@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T03:28:27.962066Z",
+  "generated_at": "2026-12-20T09:03:29.285334Z",
   "runner_geo": {
-    "ip": "3.42.157.177",
+    "ip": "3.42.157.94",
     "city": "Boardman",
     "region": "Oregon",
     "country": "US",
@@ -13,7 +13,7 @@
       {
         "url": "https://piratebayproxy.live",
         "tier": "GOAT",
-        "score": 0.8754042964659708,
+        "score": 0.872869734018958,
         "avg_response_ms": 266.6134188000015,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:23.088638Z",
@@ -22,7 +22,7 @@
       {
         "url": "https://pirateproxy.live",
         "tier": "GOAT",
-        "score": 0.8754038095992152,
+        "score": 0.8728692395413737,
         "avg_response_ms": 369.6337869999987,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:17.993630Z",
@@ -31,7 +31,7 @@
       {
         "url": "https://thepiratebay10.info",
         "tier": "GOAT",
-        "score": 0.8754034121850172,
+        "score": 0.8728688343620641,
         "avg_response_ms": 310.2564405999985,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:13.301185Z",
@@ -40,7 +40,7 @@
       {
         "url": "https://thepiratebay10.xyz",
         "tier": "GOAT",
-        "score": 0.8754030089025564,
+        "score": 0.8728684240673119,
         "avg_response_ms": 156.12141239999886,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:11.346304Z",
@@ -49,7 +49,7 @@
       {
         "url": "https://tpb.party",
         "tier": "GOAT",
-        "score": 0.875402107498949,
+        "score": 0.8728675078449366,
         "avg_response_ms": 285.55188269999616,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:02.224260Z",
@@ -58,7 +58,7 @@
       {
         "url": "https://piratebay.party",
         "tier": "GOAT",
-        "score": 0.8754017240897435,
+        "score": 0.8728671169141726,
         "avg_response_ms": 412.47611739999854,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:27:59.150400Z",
@@ -67,7 +67,7 @@
       {
         "url": "https://piratebay.live",
         "tier": "GOAT",
-        "score": 0.875401317550459,
+        "score": 0.8728667033059991,
         "avg_response_ms": 343.27718769999933,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:27:53.868087Z",
@@ -76,7 +76,7 @@
       {
         "url": "https://thepiratebay.party",
         "tier": "GOAT",
-        "score": 0.8754004766983338,
+        "score": 0.8728658478331951,
         "avg_response_ms": 482.8414463000037,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:27:46.867952Z",
@@ -85,7 +85,7 @@
       {
         "url": "https://thepiratebay10.org",
         "tier": "GOAT",
-        "score": 0.8753971205868393,
+        "score": 0.8728625439513573,
         "avg_response_ms": 326.8767696999994,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:06.140115Z",
@@ -94,7 +94,7 @@
       {
         "url": "https://thepiratebay.zone",
         "tier": "GOAT",
-        "score": 0.8753956463847188,
+        "score": 0.8728610400414192,
         "avg_response_ms": 285.6827861000028,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:27:51.362470Z",
@@ -103,7 +103,7 @@
       {
         "url": "https://piratebayproxy.info",
         "tier": "GOAT",
-        "score": 0.872128563821921,
+        "score": 0.8696030244201036,
         "avg_response_ms": 141.33641650000325,
         "fallen_comrade": false,
         "last_checked": "2026-12-20T03:28:25.824137Z",
@@ -114,7 +114,7 @@
       {
         "url": "https://eztv.wf",
         "tier": "GOAT",
-        "score": 0.8623427531729674,
+        "score": 0.8598392654208259,
         "avg_response_ms": 630.2962478000012,
         "fallen_comrade": true,
         "last_checked": "2026-12-20T03:27:46.880380Z",
@@ -123,7 +123,7 @@
       {
         "url": "https://eztv.tf",
         "tier": "GOAT",
-        "score": 0.8601572434894107,
+        "score": 0.8576578909877569,
         "avg_response_ms": 485.42294919999523,
         "fallen_comrade": true,
         "last_checked": "2026-12-20T03:27:49.833200Z",
